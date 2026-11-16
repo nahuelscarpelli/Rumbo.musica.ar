@@ -173,8 +173,8 @@ export function Show() {
               videoId={SHOW_VIDEOS.backstage}
             />
             <ShowVideoCard
-              label="El show"
-              title="Del Silencio a la Luna — resumen del show"
+              label="After movie"
+              title="Del Silencio a la Luna — after movie"
               videoId={SHOW_VIDEOS.recap}
             />
           </div>

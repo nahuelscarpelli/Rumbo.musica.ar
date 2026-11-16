@@ -107,7 +107,7 @@ export const UPCOMING_DATES: ShowDate[] = [];
  */
 export const SHOW_VIDEOS = {
   backstage: "BLW_kJs3qMM" as string | null,
-  recap: null as string | null,
+  recap: "jU4x418NSZs" as string | null,
 };
 
 export const SOUND_TAGS = [
