@@ -8,14 +8,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#0a0a0a",
-        surface: "#111111",
-        border: "#1f1f1f",
-        accent: "#9c4a2c",
-        "accent-2": "#e8d5b7",
-        text: "#f0f0f0",
-        muted: "#8a8a8a",
-        "show-bg": "#0a0a14",
+        bg: "#362A22",
+        surface: "#533F2D",
+        border: "#7A553A",
+        accent: "#B08968",
+        "accent-2": "#D6BFA6",
+        text: "#FFF8E6",
+        muted: "#A09078",
+        "show-bg": "#2D211A",
       },
       fontFamily: {
         display: ["var(--font-display)", "system-ui", "sans-serif"],

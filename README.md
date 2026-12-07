@@ -170,7 +170,7 @@ Los enlaces de descarga ya apuntan ahí.
 
 ## Diseño
 
-- Paleta oscura (`#0a0a0a` base) con acento óxido/rust (`#9c4a2c`) y crema cálido (`#e8d5b7`).
+- Paleta cálida tierra/café (ver `/public/brand/palette.md`): base Autumn Soil (`#362A22`), acento Caramel Roast (`#B08968`), crema Oat Milk (`#FFF8E6`).
 - Tipografías: **Bebas Neue** (display) + **DM Mono** (cuerpo y técnico).
 - Grain overlay SVG inline aplicado sobre todo el `<body>`.
 - Animaciones con `prefers-reduced-motion` respetado.

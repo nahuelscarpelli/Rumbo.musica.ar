@@ -23,7 +23,7 @@ export function Show() {
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 80% 10%, rgba(232,213,183,0.08) 0%, transparent 40%), radial-gradient(circle at 15% 90%, rgba(156,74,44,0.10) 0%, transparent 45%)",
+            "radial-gradient(circle at 80% 10%, rgba(214,191,166,0.08) 0%, transparent 40%), radial-gradient(circle at 15% 90%, rgba(176,137,104,0.10) 0%, transparent 45%)",
         }}
       />
 
@@ -103,7 +103,7 @@ export function Show() {
                     <span
                       className="relative z-10 flex h-6 w-6 items-center justify-center rounded-full border border-text/40"
                       style={{
-                        background: `radial-gradient(circle, rgba(232,213,183,${0.1 + i * 0.18}) 0%, transparent 70%)`,
+                        background: `radial-gradient(circle, rgba(214,191,166,${0.1 + i * 0.18}) 0%, transparent 70%)`,
                       }}
                     >
                       <span

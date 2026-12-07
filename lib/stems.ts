@@ -10,10 +10,10 @@ export type StemMeta = {
 };
 
 export const STEMS: StemMeta[] = [
-  { name: "drums", label: "Batería", symbol: "BAT", color: "#9c4a2c" },
+  { name: "drums", label: "Batería", symbol: "BAT", color: "#B08968" },
   { name: "bass", label: "Bajo", symbol: "BJO", color: "#2980b9" },
   { name: "guitars", label: "Guitarras", symbol: "GTR", color: "#e67e22" },
-  { name: "vocals", label: "Voz", symbol: "VOZ", color: "#e8d5b7" },
+  { name: "vocals", label: "Voz", symbol: "VOZ", color: "#D6BFA6" },
   { name: "fx", label: "FX", symbol: "FX", color: "#8e44ad" },
   { name: "mix", label: "Teclados y más", symbol: "TEC", color: "#16a085" },
 ];

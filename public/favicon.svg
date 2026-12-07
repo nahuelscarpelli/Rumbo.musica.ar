@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 758" preserveAspectRatio="xMidYMid meet">
-<rect width="2000" height="758" fill="#0a0a0a"/>
+<rect width="2000" height="758" fill="#362A22"/>
 <g transform="translate(0.000000,758.000000) scale(0.200000,-0.200000)"
-fill="#f0f0f0" stroke="none">
+fill="#FFF8E6" stroke="none">
 <path d="M500 3336 c-114 -24 -131 -51 -151 -231 -16 -151 -17 -201 -1 -350 9
 -80 11 -176 7 -290 -7 -180 -3 -209 37 -252 45 -48 96 -20 158 87 22 38 61 86
 86 107 25 21 94 97 152 168 58 72 136 164 173 205 37 41 84 106 105 144 24 44
