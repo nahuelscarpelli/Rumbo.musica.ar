@@ -18,8 +18,8 @@ const config: Config = {
         "show-bg": "#0a0a14",
       },
       fontFamily: {
-        display: ["var(--font-display)", "Oswald", "Impact", "Arial Narrow", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        display: ["var(--font-display)"],
+        mono: ["var(--font-mono)"],
       },
       letterSpacing: {
         wider2: "0.18em",

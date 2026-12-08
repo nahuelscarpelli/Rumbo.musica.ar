@@ -10,6 +10,12 @@
   --color-accent-2: #D6BFA6;
   --color-text: #FFF8E6;
   --color-muted: #A09078;
+
+  /* Loaded via <link> in app/layout.tsx from Google Fonts.
+     Kept as CSS vars so Tailwind's font-display / font-mono keep working
+     and so the fallback chain is centralised here. */
+  --font-display: "Anton", "Oswald", "Impact", "Arial Narrow", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "Courier New", monospace;
 }
 
 @layer base {
@@ -21,7 +27,7 @@
   body {
     background-color: var(--color-bg);
     color: var(--color-text);
-    font-family: var(--font-mono), ui-monospace, monospace;
+    font-family: var(--font-mono);
     font-feature-settings: "ss01", "ss02";
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -34,9 +40,9 @@
   }
 
   h1, h2, h3, h4 {
-    font-family: var(--font-display), "Oswald", "Impact", "Arial Narrow", system-ui, sans-serif;
-    /* Anton only ships weight 400 — forcing 700 triggers synthetic bold
-       and distorts the letterforms. Keep the designer's weight. */
+    font-family: var(--font-display);
+    /* Anton only ships weight 400 — forzar 700 dispara synthetic bold
+       y deforma las letterforms. Mantener el weight nativo. */
     font-weight: 400;
     letter-spacing: 0.02em;
   }

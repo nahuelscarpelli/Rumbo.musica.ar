@@ -1,24 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Anton, DM_Mono } from "next/font/google";
 import "./globals.css";
 import { Cursor } from "@/components/ui/Cursor";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { ScrollToTopFab } from "@/components/ScrollToTopFab";
 import { MusicGroupSchema, WebsiteSchema } from "@/components/seo/StructuredData";
-
-const display = Anton({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-display",
-  display: "swap",
-});
-
-const mono = DM_Mono({
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  variable: "--font-mono",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://rumbo.musica.ar"),
@@ -110,8 +95,18 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es-AR" className={`${display.variable} ${mono.variable}`}>
+    <html lang="es-AR">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@300;400;500&display=swap"
+        />
         <MusicGroupSchema />
         <WebsiteSchema />
       </head>
