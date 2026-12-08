@@ -114,7 +114,7 @@ export function Musica() {
                           rel="noopener noreferrer"
                           className="border border-border px-4 py-2 font-mono text-[10px] uppercase tracking-widest2 text-text/80 hover:border-accent hover:text-accent transition-colors"
                         >
-                          ▶ Spotify
+                          <svg aria-hidden viewBox="0 0 10 10" className="inline-block h-[0.85em] w-[0.85em] fill-current mr-1 align-[-0.1em]"><path d="M2 1 L9 5 L2 9 Z" /></svg>Spotify
                         </a>
                       )}
                       {release.youtubeUrl && (
@@ -124,7 +124,7 @@ export function Musica() {
                           rel="noopener noreferrer"
                           className="border border-border px-4 py-2 font-mono text-[10px] uppercase tracking-widest2 text-text/80 hover:border-accent hover:text-accent transition-colors"
                         >
-                          ▶ YouTube
+                          <svg aria-hidden viewBox="0 0 10 10" className="inline-block h-[0.85em] w-[0.85em] fill-current mr-1 align-[-0.1em]"><path d="M2 1 L9 5 L2 9 Z" /></svg>YouTube
                         </a>
                       )}
                     </div>

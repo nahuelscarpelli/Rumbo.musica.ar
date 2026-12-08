@@ -107,7 +107,15 @@ export function StemPlayer() {
                 aria-label={isPlaying ? "Pausar" : "Reproducir"}
                 className="grid h-9 w-9 place-items-center border border-text/60 text-sm transition-colors hover:border-accent hover:text-accent"
               >
-                {isPlaying ? "❚❚" : "▶"}
+                {isPlaying ? (
+                  <svg aria-hidden viewBox="0 0 10 10" className="h-3 w-3 fill-current">
+                    <rect x="2" y="1" width="2" height="8" /><rect x="6" y="1" width="2" height="8" />
+                  </svg>
+                ) : (
+                  <svg aria-hidden viewBox="0 0 10 10" className="h-3 w-3 fill-current">
+                    <path d="M2 1 L9 5 L2 9 Z" />
+                  </svg>
+                )}
               </button>
               <button
                 type="button"

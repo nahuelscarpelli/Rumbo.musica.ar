@@ -247,10 +247,17 @@ export type PressPhoto = {
 };
 
 /**
- * Fotos de prensa — sin crédito a pedido de la banda.
- * El array se llena cuando Nahuel elija las finales de /brand/drive.
+ * Fotos de prensa — sin crédito a pedido de la banda. Mismo pool
+ * que la galería del home para mantener coherencia visual.
  */
-export const PRENSA_PHOTOS: PressPhoto[] = [];
+export const PRENSA_PHOTOS: PressPhoto[] = Array.from({ length: 12 }, (_, i) => {
+  const n = String(i + 1).padStart(2, "0");
+  return {
+    src: `/galeria/galeria-${n}.jpg`,
+    aspect: "vertical" as const,
+    alt: `RUMBO en vivo — ${n}`,
+  };
+});
 
 /** Video destacado para /prensa (EN VIVO). Hardcoded — no depende de env var. */
 export const PRENSA_VIDEO_ID = "36-X6NDK_Ms";

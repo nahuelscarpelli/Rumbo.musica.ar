@@ -110,7 +110,9 @@ export function Hero() {
             rel="noopener noreferrer"
             className="btn-primary"
           >
-            <span aria-hidden>▶</span>
+            <svg aria-hidden viewBox="0 0 10 10" className="inline-block h-[0.8em] w-[0.8em] fill-current">
+              <path d="M2 1 L9 5 L2 9 Z" />
+            </svg>
             Escuchanos
           </a>
           <a href="#show" className="btn-ghost">
