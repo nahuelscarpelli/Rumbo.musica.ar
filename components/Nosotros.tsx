@@ -47,7 +47,7 @@ export function Nosotros() {
                     alt={`${m.name} — ${m.role}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover grayscale-[0.3] transition-all duration-700 group-hover:scale-[1.04] group-hover:grayscale-0"
+                    className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                   />
                 ) : (
                   <div className="absolute inset-0 flex items-center justify-center">
