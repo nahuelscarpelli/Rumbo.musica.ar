@@ -36,7 +36,7 @@ export function StemCard({
     >
       {/* Symbol */}
       <span
-        className="font-mono text-[10px] font-bold uppercase tracking-widest2 transition-colors"
+        className="font-mono text-[10px] font-medium uppercase tracking-widest2 transition-colors"
         style={{ color: isActive ? stem.color : "var(--color-muted)" }}
       >
         {stem.symbol}
