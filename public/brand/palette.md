@@ -22,23 +22,23 @@ vienen de las dos láminas que compartió Nahuel (dic 2026).
 | Warm Cappuccino | `#D6BFA6` | Beige claro, candidato a `accent-2`.               |
 | Creamy Latte    | `#F3E9D7` | Crema suave, alternativa más cálida a Oat Milk.    |
 
-## Mapeo propuesto a tokens de Tailwind
+## Mapeo vigente (Opción B — negro base + marrones cálidos)
 
-> Actual: `bg #0a0a0a`, `surface #111`, `border #1f1f1f`, `accent #9c4a2c`,
-> `accent-2 #e8d5b7`, `text #f0f0f0`, `muted #8a8a8a`.
+Elegido para preservar el peso cinematográfico de fondo negro, con
+toda la gama tierra entrando en surface, borders, acentos y textos.
 
-| Token       | Actual    | Propuesto  | Nombre palette   |
-| ----------- | --------- | ---------- | ---------------- |
-| `bg`        | `#0a0a0a` | `#362A22`  | Autumn Soil      |
-| `surface`   | `#111111` | `#533F2D`  | Walnut Brown     |
-| `border`    | `#1f1f1f` | `#7A553A`  | Mocha Bean (–opacidad) |
-| `accent`    | `#9c4a2c` | `#B08968`  | Caramel Roast    |
-| `accent-2`  | `#e8d5b7` | `#D6BFA6`  | Warm Cappuccino  |
-| `text`      | `#f0f0f0` | `#FFF8E6`  | Oat Milk         |
-| `muted`     | `#8a8a8a` | `#B08968/60` (Caramel desaturado) |     |
-| `show-bg`   | `#0a0a14` | `#362A22`  | Autumn Soil (sin el tinte azul) |
+| Token       | Valor     | Nombre palette              |
+| ----------- | --------- | --------------------------- |
+| `bg`        | `#0a0a0a` | Negro cinematográfico       |
+| `surface`   | `#362A22` | Autumn Soil                 |
+| `border`    | `#533F2D` | Walnut Brown                |
+| `accent`    | `#B08968` | Caramel Roast               |
+| `accent-2`  | `#D6BFA6` | Warm Cappuccino             |
+| `text`      | `#FFF8E6` | Oat Milk                    |
+| `muted`     | `#A09078` | Caramel desaturado          |
+| `show-bg`   | `#0a0a14` | Negro con tinte noche       |
 
-**Fall Moss (`#676338`)** no entra en los tokens globales — lo dejaría
-como color de acento puntual para el Acto 2 ("El Despertar", raíz/hojas)
-en `/sobre`, donde ya cae de bronce. No todas las paletas necesitan 8
-colores activos.
+**Fuera del sistema global**: Mocha Bean (`#7A553A`), Espresso Shot
+(`#3B2A22`) ≈ Autumn Soil, Creamy Latte (`#F3E9D7`), Fall Moss
+(`#676338`) — este último reservado como acento puntual del Acto 2
+("El Despertar", raíz/hojas) si en algún momento se toca `/sobre`.

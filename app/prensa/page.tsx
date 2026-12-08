@@ -334,14 +334,6 @@ export default function PrensaPage() {
                           className={`object-cover ${p.monochrome ? "grayscale" : ""}`}
                         />
                       </div>
-                      <div className="flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-widest2">
-                        <span className="text-text/70">
-                          {p.photographer}
-                          {p.handle && (
-                            <span className="ml-1 text-muted">{p.handle}</span>
-                          )}
-                        </span>
-                      </div>
                       <div className="flex gap-1 print:hidden">
                         <a
                           href={p.hiResUrl ?? p.src}

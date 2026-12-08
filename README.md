@@ -170,7 +170,7 @@ Los enlaces de descarga ya apuntan ahí.
 
 ## Diseño
 
-- Paleta cálida tierra/café (ver `/public/brand/palette.md`): base Autumn Soil (`#362A22`), acento Caramel Roast (`#B08968`), crema Oat Milk (`#FFF8E6`).
+- Paleta híbrida (ver `/public/brand/palette.md`): base negra `#0a0a0a` + surface/acentos cálidos (Autumn Soil, Walnut, Caramel Roast, Warm Cappuccino, Oat Milk).
 - Tipografías: **Bebas Neue** (display) + **DM Mono** (cuerpo y técnico).
 - Grain overlay SVG inline aplicado sobre todo el `<body>`.
 - Animaciones con `prefers-reduced-motion` respetado.

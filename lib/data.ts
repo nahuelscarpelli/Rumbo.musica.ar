@@ -240,8 +240,6 @@ export type PressPhoto = {
   src: string;
   /** URL de descarga en alta (300dpi). Puede coincidir con src si no hay hi-res todavía. */
   hiResUrl?: string;
-  photographer: string;
-  handle?: string;
   aspect: "vertical" | "horizontal";
   /** Marcar en b/n para que los diarios sepan que existe una versión monocromo. */
   monochrome?: boolean;
@@ -249,24 +247,10 @@ export type PressPhoto = {
 };
 
 /**
- * Fotos de prensa — reusa el pool de /public/galeria/ y agrega crédito
- * por foto. hiResUrl y aspecto son TODO por confirmar; por ahora todo
- * apunta al mismo archivo y se asume "horizontal" (el layout tolera ambos).
- * Créditos según mapping confirmado por RUMBO.
+ * Fotos de prensa — sin crédito a pedido de la banda.
+ * El array se llena cuando Nahuel elija las finales de /brand/drive.
  */
-export const PRENSA_PHOTOS: PressPhoto[] = [
-  { src: "/galeria/galeria-01.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 01" },
-  { src: "/galeria/galeria-02.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 02" },
-  { src: "/galeria/galeria-03.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 03" },
-  { src: "/galeria/galeria-04.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 04" },
-  { src: "/galeria/galeria-05.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 05" },
-  { src: "/galeria/galeria-06.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 06" },
-  { src: "/galeria/galeria-07.jpg", photographer: "Jorge Ariel",       handle: "@jorgearielfotografia", aspect: "horizontal", alt: "RUMBO en vivo — 07" },
-  { src: "/galeria/galeria-08.jpg", photographer: "Jorge Ariel",       handle: "@jorgearielfotografia", aspect: "horizontal", alt: "RUMBO en vivo — 08" },
-  { src: "/galeria/galeria-09.jpg", photographer: "Jeremías Vilchez", handle: "@jere.vilchez", aspect: "horizontal", alt: "RUMBO en vivo — 09" },
-  { src: "/galeria/galeria-10.jpg", photographer: "Pablo Arias", aspect: "horizontal", alt: "RUMBO en vivo — 10" },
-  { src: "/galeria/galeria-11.jpg", photographer: "Pablo Arias", aspect: "horizontal", alt: "RUMBO en vivo — 11" },
-];
+export const PRENSA_PHOTOS: PressPhoto[] = [];
 
 /** Video destacado para /prensa (EN VIVO). Hardcoded — no depende de env var. */
 export const PRENSA_VIDEO_ID = "36-X6NDK_Ms";

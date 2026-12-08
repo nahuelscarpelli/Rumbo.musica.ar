@@ -12,7 +12,7 @@ type Photo = {
   alt: string;
 };
 
-const PHOTOS: Photo[] = Array.from({ length: 11 }, (_, i) => {
+const PHOTOS: Photo[] = Array.from({ length: 12 }, (_, i) => {
   const n = String(i + 1).padStart(2, "0");
   return {
     id: i + 1,
