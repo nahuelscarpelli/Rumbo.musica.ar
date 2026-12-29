@@ -290,6 +290,11 @@ export default function PrensaPage() {
                         </span>
                       )}
                     </p>
+                    {m.quote && (
+                      <p className="mt-2 border-l border-accent/60 pl-3 text-sm italic text-text/75">
+                        «{m.quote}»
+                      </p>
+                    )}
                     {m.context && (
                       <p className="mt-1 text-sm text-text/60">{m.context}</p>
                     )}

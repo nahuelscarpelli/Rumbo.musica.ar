@@ -187,13 +187,37 @@ export const PRENSA_BIOS = {
 export type PressMention = {
   outlet: string;
   title: string;
+  /** Línea descriptiva corta (p.ej. "Seleccionados por La Cima FM"). */
   context?: string;
+  /** Extracto literal del artículo — una frase breve que levante en el dossier. */
+  quote?: string;
+  /** Fecha de publicación (ISO corto o texto amigable). */
   date?: string;
   url?: string;
 };
 
 /** Menciones de prensa. Array vacío → la sección no se renderiza. */
 export const PRENSA_MENTIONS: PressMention[] = [
+  {
+    outlet: "Espectáculos Mendoza",
+    title: "RUMBO celebra su primera Peña con artistas invitados y nueva música de raíz mendocina",
+    quote: "Una banda mendocina que mezcla el folclore con sonidos contemporáneos y suma artistas invitados.",
+    date: "26 · 10 · 2026",
+    url: "https://www.espectaculos-mza.com/musica/rumbo-celebra-pena-artistas-invitados-23-rios/",
+  },
+  {
+    outlet: "Mendoza24",
+    title: "RUMBO celebra su primera Peña con artistas invitados y nueva música de raíz mendocina",
+    quote: "La banda reúne la escena folclórica local con nueva música de raíz mendocina y artistas invitados.",
+    date: "27 · 10 · 2026",
+    url: "https://mendoza24.com.ar/entretenimiento/37105-RUMBO-celebra-su-primera-Penia-con-artistas-invitados-y-nueva-musica-de-raiz-mendocina",
+  },
+  {
+    outlet: "MendoVoz",
+    title: "RUMBO presenta su primera peña folclórica con artistas invitados en 23 Ríos",
+    date: "27 · 10 · 2026",
+    url: "https://www.mendovoz.com/eskpe/2026/10/27/rumbo-presenta-su-primera-pena-folclorica-con-artistas-invitados-en-23-rios-169958.html",
+  },
   {
     outlet: "Cosquín Rock Radio",
     title: "Sacamos las Bandas del Garaje",
